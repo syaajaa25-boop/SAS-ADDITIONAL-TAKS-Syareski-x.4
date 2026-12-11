@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✨ Interactive Practice Quiz | Syareski Amelia Ilham</title>
+<style>
+:root{--p:#9d174d;--pk:#db2777;--sf:#fce7f3;--bg:#fff5f7;--tx:#2d1a22;--mt:#6e4e5b;--bd:#fbcfe8}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:var(--bg);background-image:radial-gradient(#fbcfe8 1.2px,transparent 1.2px);background-size:20px 20px;color:var(--tx);line-height:1.6}
+nav{background:#fff;border-bottom:2px dashed var(--bd);position:sticky;top:0;z-index:99;padding:.8rem 1rem}
+.nw{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem}
+.brand{font-weight:800;color:var(--p);font-size:1.1rem;text-decoration:none}
+.nl{display:flex;flex-wrap:wrap;gap:.4rem}
+.nb{background:var(--sf);color:var(--p);border:1.5px solid var(--bd);padding:.4rem .9rem;border-radius:999px;font-weight:700;font-size:.84rem;text-decoration:none}
+.nb.act,.nb:hover{background:var(--pk);color:#fff}
+main{max-width:1000px;margin:1.5rem auto;padding:0 1rem}
+.sh{background:#fff;border:1.5px solid var(--bd);border-left:6px solid var(--pk);border-radius:14px;padding:1rem 1.2rem;margin-bottom:1.2rem}
+.sh h2{color:var(--p);font-size:1.45rem}
+.card{background:#fff;border:1.5px solid var(--bd);border-radius:16px;padding:1.2rem;margin-bottom:1.2rem}
+.qi{border:1.5px solid var(--bd);border-radius:14px;padding:1rem;margin-bottom:.9rem}
+.qt{background:#fce7f3;color:var(--p);font-size:.73rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;display:inline-block;margin-bottom:.4rem}
+.qo label{display:block;padding:.45rem .7rem;margin:.3rem 0;border:1px solid var(--bd);border-radius:8px;cursor:pointer;font-size:.9rem}
+.fb{margin-top:.5rem;font-size:.87rem;font-weight:600;padding:.5rem .75rem;border-radius:8px;display:none}
+.fb.ok{display:block;background:#dcfce7;color:#15803d}
+.fb.no{display:block;background:#ffe4e6;color:#be123c}
+.btn{background:var(--pk);color:#fff;border:none;padding:.65rem 1.3rem;border-radius:999px;font-weight:700;cursor:pointer;font-size:.9rem;text-decoration:none;display:inline-block}
+.btn2{background:#fce7f3;color:var(--p);border:1.5px solid #f9a8d4;padding:.65rem 1.1rem;border-radius:999px;font-weight:700;cursor:pointer;margin-left:.4rem;font-size:.9rem}
+#sc{font-weight:800;padding:.55rem 1rem;border-radius:999px;background:#fdf2f8;border:2px solid var(--pk);color:var(--p);display:none;margin-top:.75rem}
+.rnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem;margin:1.2rem 0;padding:.9rem;background:#fff;border:2px dashed #f9a8d4;border-radius:16px}
+footer{text-align:center;padding:1.3rem;color:var(--mt);font-size:.85rem;background:#fff;border-top:2px dashed var(--bd);margin-top:2rem}
+</style>
+</head>
+<body>
+<nav><div class="nw"><a href="index.html" class="brand">🎀 English Wajib Ribbon</a><div class="nl">
+<a href="index.html" class="nb">🎀 Home &amp; Unit 1</a>
+<a href="unit2.html" class="nb">📖 Unit 2</a>
+<a href="quiz.html" class="nb act">✨ Quiz (10 Qs)</a>
+</div></div></nav>
+
+<main>
+<div class="sh"><h2>✨ Interactive Practice Quiz (Unit 1 &amp; Unit 2)</h2><p style="font-size:.88rem;color:#6e4e5b">Answer all 10 questions below and click "Check Answers" to view your instant score.</p></div>
+
+<div class="card">
+<div id="qbox"></div>
+<button class="btn" onclick="cek()">🎀 Check Answers</button>
+<button class="btn2" onclick="rst()">Reset Quiz</button>
+<div id="sc"></div>
+</div>
+
+<div class="rnav">
+<a href="unit2.html" class="nb">&larr; 🎀 Back to Unit 2</a>
+<a href="index.html" class="btn">🎀 Back to Home &amp; Unit 1</a>
+</div>
+</main>
+
+<footer>🎀 Created by <strong>Syareski Amelia Ilham</strong> (Class X.4 — SMA IT Al Ittihad) &bull; English Wajib Study Website 🎀</footer>
+
+<script>
+const qz=[
+{u:"Unit 1 — Present Tenses",q:"1. I'm tired because I _______ trouble sleeping for a month now.",o:["have","am having","have been having","had"],a:2,e:"Present Perfect Continuous is used for actions continuing up to now."},
+{u:"Unit 1 — Future Tenses",q:"2. I've got an appointment tomorrow. I _______ the dentist at 10 a.m.",o:["will see","am seeing","see","have seen"],a:1,e:"Present Continuous is used for fixed future arrangements."},
+{u:"Unit 1 — Future Tenses",q:"3. I _______ chocolate next year. That's my New Year's resolution!",o:["am not going to eat","won't have eaten","don't eat","wasn't eating"],a:0,e:"'Be going to' expresses future intentions and resolutions."},
+{u:"Unit 1 — Vocabulary",q:"4. After failing his driving test, he decided not to _______ and kept practising.",o:["take up","give up","settle down","retire"],a:1,e:"'Give up' means to stop doing or trying something."},
+{u:"Unit 1 — WordWise",q:"5. It isn't my decision. It's completely _______ you.",o:["up to","what's up","time is up","not up to"],a:0,e:"'It's up to you' means it is your own decision."},
+{u:"Unit 2 — Narrative Tenses",q:"6. While the slaves _______ in the fields, a fire suddenly started.",o:["worked","had worked","were working","would work"],a:2,e:"Past Continuous describes an ongoing action interrupted by Past Simple."},
+{u:"Unit 2 — Narrative Tenses",q:"7. When I got to the party, nobody was there. Everybody _______ home.",o:["went","was going","had gone","used to go"],a:2,e:"Past Perfect Simple shows an action completed before another past event."},
+{u:"Unit 2 — Used to & Would",q:"8. When I was a child, we _______ a cat named Tubby.",o:["would have","used to have","would having","are used to have"],a:1,e:"With stative verbs like 'have', we must use 'used to', not 'would'."},
+{u:"Unit 2 — Vocabulary",q:"9. The terrible news about the accident _______ the whole town.",o:["begged","demolished","shocked","smashed"],a:2,e:"'Shocked' means surprised and deeply upset people."},
+{u:"Unit 2 — Vocabulary",q:"10. Dome houses have curved surfaces so they can _______ strong winds.",o:["stand up to","lack of","give up","settle down"],a:0,e:"'Stand up to' means to survive by resisting a strong force."}
+];
+function rdr(){document.getElementById('qbox').innerHTML=qz.map((x,i)=>`<div class="qi"><span class="qt">${x.u}</span><div style="font-weight:700;margin-bottom:.45rem">${x.q}</div><div class="qo">${x.o.map((v,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${v}</label>`).join('')}</div><div class="fb" id="f${i}"></div></div>`).join('')}
+function cek(){let s=0;qz.forEach((x,i)=>{const c=document.querySelector(`input[name="q${i}"]:checked`),f=document.getElementById(`f${i}`);if(c&&+c.value===x.a){s++;f.className='fb ok';f.textContent=`Correct! ${x.e}`}else{f.className='fb no';f.textContent=`Incorrect. Answer: "${x.o[x.a]}" — ${x.e}`}});const b=document.getElementById('sc');b.style.display='inline-block';b.textContent=`🎀 Your Score: ${s} / 10 (${s*10}%)`}
+function rst(){rdr();document.getElementById('sc').style.display='none'}
+rdr();
+</script>
+</body>
+</html>
