@@ -1,126 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>🎀 English Wajib Study Guide | Syareski Amelia Ilham</title>
-  <style>
-    :root {
-      --p: #9d174d;
-      --pk: #db2777;
-      --sf: #fce7f3;
-      --bg: #fff5f7;
-      --tx: #2d1a22;
-      --mt: #6e4e5b;
-      --bd: #fbcfe8;
-    }
-    html { scroll-behavior: smooth; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: var(--bg); background-image: radial-gradient(#fbcfe8 1.2px, transparent 1.2px); background-size: 20px 20px; color: var(--tx); line-height: 1.6; }
-    nav { background: #fff; border-bottom: 2px dashed var(--bd); position: sticky; top: 0; z-index: 99; padding: 0.8rem 1rem; box-shadow: 0 2px 10px rgba(157,23,77,0.06); }
-    .nav-w { max-width: 1050px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
-    .brand { font-weight: 800; color: var(--p); font-size: 1.1rem; text-decoration: none; }
-    .nav-l { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-    .nav-b { background: var(--sf); color: var(--p); border: 1.5px solid var(--bd); padding: 0.4rem 0.9rem; border-radius: 999px; font-weight: 700; font-size: 0.84rem; text-decoration: none; display: inline-block; }
-    .nav-b:hover { background: var(--pk); color: #fff; }
-    .hero { background: linear-gradient(135deg, #fdf2f8, #fbcfe8); border-bottom: 2px dashed #f9a8d4; padding: 2rem 1rem; text-align: center; }
-    .hero-b { max-width: 820px; margin: auto; background: #fff; border: 2px solid #f9a8d4; border-radius: 22px; padding: 1.5rem 1.2rem; box-shadow: 0 8px 20px rgba(157,23,77,0.07); }
-    .rib { color: var(--pk); letter-spacing: 4px; font-size: 1.1rem; margin-bottom: 0.4rem; }
-    .bdg { display: inline-block; background: var(--pk); color: #fff; padding: 0.3rem 0.9rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; margin-bottom: 0.7rem; }
-    .hero h1 { color: var(--p); font-size: 1.75rem; margin-bottom: 0.5rem; }
-    .hero p { color: var(--mt); font-size: 0.94rem; margin-bottom: 1.2rem; }
-    .inf { background: #fff5f7; border: 1.5px dashed #f472b6; border-radius: 14px; padding: 0.95rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 0.7rem; text-align: left; }
-    .inf small { display: block; font-size: 0.68rem; text-transform: uppercase; color: var(--pk); font-weight: 700; }
-    .inf strong { color: var(--p); font-size: 0.94rem; }
-    main { max-width: 1050px; margin: 1.6rem auto; padding: 0 1rem; }
-    .s-hd { background: #fff; border: 1.5px solid var(--bd); border-left: 6px solid var(--pk); border-radius: 14px; padding: 1rem 1.2rem; margin: 1.5rem 0 1rem; scroll-margin-top: 75px; }
-    .s-hd h2 { color: var(--p); font-size: 1.45rem; }
-    .s-hd p { color: var(--mt); font-size: 0.88rem; }
-    .card { background: #fff; border: 1.5px solid var(--bd); border-radius: 16px; padding: 1.25rem; margin-bottom: 1.2rem; }
-    .card h3 { color: var(--p); font-size: 1.15rem; margin-bottom: 0.7rem; padding-bottom: 0.4rem; border-bottom: 1.5px dashed var(--bd); }
-    .g2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 0.85rem; margin-top: 0.7rem; }
-    .box { background: #fff5f7; border: 1px solid var(--bd); padding: 0.9rem; border-radius: 12px; font-size: 0.9rem; }
-    .gb { border: 1.5px solid var(--bd); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; background: #fffafc; }
-    .gt { font-weight: 800; color: var(--p); font-size: 1.05rem; margin-bottom: 0.4rem; }
-    .fbx { background: #fdf2f8; border-left: 4px solid var(--pk); padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.85rem; }
-    .tm { background: #fff1f2; border: 1px dashed #fb7185; padding: 0.55rem 0.8rem; border-radius: 8px; font-size: 0.85rem; margin: 0.7rem 0; color: #881337; }
-    ul, ol { padding-left: 1.2rem; font-size: 0.91rem; }
-    li { margin-bottom: 0.35rem; }
-    .tw { overflow-x: auto; border: 1px solid var(--bd); border-radius: 10px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
-    th, td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--bd); text-align: left; }
-    th { background: #fce7f3; color: var(--p); }
-    tr:nth-child(even) { background: #fff9fb; }
-    .vw { font-weight: 700; color: var(--p); }
-    .btn { background: var(--pk); color: #fff; border: none; padding: 0.6rem 1.25rem; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.88rem; text-decoration: none; display: inline-block; margin-top: 0.5rem; }
-    .btn:hover { background: var(--p); }
-    .ribbon-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin: 1.25rem 0; padding: 0.9rem; background: #fff; border: 2px dashed #f9a8d4; border-radius: 16px; }
-    details.q-ans { margin-top: 0.6rem; background: #fdf2f8; border: 1px solid #f9a8d4; border-radius: 10px; padding: 0.5rem 0.8rem; }
-    details.q-ans summary { font-weight: 700; color: var(--pk); cursor: pointer; font-size: 0.88rem; }
-    details.q-ans p { margin-top: 0.4rem; font-size: 0.88rem; color: #15803d; font-weight: 600; }
-    .qi { border: 1.5px solid var(--bd); border-radius: 14px; padding: 1rem; margin-bottom: 0.9rem; }
-    .qt { background: #fce7f3; color: var(--p); font-size: 0.73rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 999px; display: inline-block; margin-bottom: 0.4rem; }
-    .qo label { display: block; padding: 0.45rem 0.7rem; margin: 0.3rem 0; border: 1px solid var(--bd); border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
-    footer { text-align: center; padding: 1.4rem 1rem; color: var(--mt); font-size: 0.86rem; background: #fff; border-top: 2px dashed var(--bd); margin-top: 2rem; }
-  </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎀 English Wajib — Home & Unit 1 | Syareski Amelia Ilham</title>
+<style>
+:root{--p:#9d174d;--pk:#db2777;--sf:#fce7f3;--bg:#fff5f7;--tx:#2d1a22;--mt:#6e4e5b;--bd:#fbcfe8}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:var(--bg);background-image:radial-gradient(#fbcfe8 1.2px,transparent 1.2px);background-size:20px 20px;color:var(--tx);line-height:1.6}
+nav{background:#fff;border-bottom:2px dashed var(--bd);position:sticky;top:0;z-index:99;padding:.8rem 1rem}
+.nw{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem}
+.brand{font-weight:800;color:var(--p);font-size:1.1rem;text-decoration:none}
+.nl{display:flex;flex-wrap:wrap;gap:.4rem}
+.nb{background:var(--sf);color:var(--p);border:1.5px solid var(--bd);padding:.4rem .9rem;border-radius:999px;font-weight:700;font-size:.84rem;text-decoration:none}
+.nb.act,.nb:hover{background:var(--pk);color:#fff}
+.hero{background:linear-gradient(135deg,#fdf2f8,#fbcfe8);border-bottom:2px dashed #f9a8d4;padding:2rem 1rem;text-align:center}
+.hb{max-width:800px;margin:auto;background:#fff;border:2px solid #f9a8d4;border-radius:22px;padding:1.5rem 1.2rem}
+.bdg{display:inline-block;background:var(--pk);color:#fff;padding:.3rem .9rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:.6rem}
+h1{color:var(--p);font-size:1.75rem;margin-bottom:.4rem}
+.inf{background:#fff5f7;border:1.5px dashed #f472b6;border-radius:14px;padding:.9rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.6rem;text-align:left;margin-top:1rem}
+.inf small{display:block;font-size:.68rem;text-transform:uppercase;color:var(--pk);font-weight:700}
+.inf strong{color:var(--p);font-size:.93rem}
+main{max-width:1000px;margin:1.5rem auto;padding:0 1rem}
+.sh{background:#fff;border:1.5px solid var(--bd);border-left:6px solid var(--pk);border-radius:14px;padding:1rem 1.2rem;margin:1.2rem 0}
+.sh h2{color:var(--p);font-size:1.4rem}
+.card{background:#fff;border:1.5px solid var(--bd);border-radius:16px;padding:1.2rem;margin-bottom:1.2rem}
+.card h3{color:var(--p);font-size:1.15rem;margin-bottom:.65rem;padding-bottom:.35rem;border-bottom:1.5px dashed var(--bd)}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.8rem;margin-top:.6rem}
+.box{background:#fff5f7;border:1px solid var(--bd);padding:.85rem;border-radius:12px;font-size:.9rem}
+.gb{border:1.5px solid var(--bd);border-radius:12px;padding:.95rem;margin-bottom:.95rem;background:#fffafc}
+.fbx{background:#fdf2f8;border-left:4px solid var(--pk);padding:.55rem .75rem;border-radius:8px;font-size:.85rem}
+.tm{background:#fff1f2;border:1px dashed #fb7185;padding:.5rem .75rem;border-radius:8px;font-size:.85rem;margin:.65rem 0;color:#881337}
+ul,ol{padding-left:1.2rem;font-size:.9rem}
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{padding:.55rem .7rem;border-bottom:1px solid var(--bd);text-align:left}
+th{background:#fce7f3;color:var(--p)}
+.vw{font-weight:700;color:var(--p)}
+.btn{background:var(--pk);color:#fff;padding:.6rem 1.25rem;border-radius:999px;font-weight:700;font-size:.88rem;text-decoration:none;display:inline-block;margin-top:.5rem}
+.rnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem;margin:1.2rem 0;padding:.9rem;background:#fff;border:2px dashed #f9a8d4;border-radius:16px}
+footer{text-align:center;padding:1.3rem;color:var(--mt);font-size:.85rem;background:#fff;border-top:2px dashed var(--bd);margin-top:2rem}
+</style>
 </head>
 <body>
+<nav><div class="nw"><a href="index.html" class="brand">🎀 English Wajib Ribbon</a><div class="nl">
+<a href="index.html" class="nb act">🎀 Home &amp; Unit 1</a>
+<a href="unit2.html" class="nb">📖 Unit 2</a>
+<a href="quiz.html" class="nb">✨ Quiz (10 Qs)</a>
+</div></div></nav>
 
-<nav><div class="nav-w">
-  <a href="#top" class="brand">🎀 English Wajib Ribbon</a>
-  <div class="nav-l">
-    <a href="#top" class="nav-b">🎀 Home</a>
-    <a href="#u1" class="nav-b">📖 Unit 1</a>
-    <a href="#u2" class="nav-b">📖 Unit 2</a>
-    <a href="#qz" class="nav-b">✨ Quiz (10 Qs)</a>
-  </div>
-</div></nav>
-
-<header id="top" class="hero"><div class="hero-b">
-  <div class="rib">🎀 ⋅ ˚̣- : ✧ : – ⭒ 🎀 ⭒ – : ✧ : -˚̣⋅ 🎀</div>
-  <span class="bdg">Interactive Digital Study Guide</span>
-  <h1>Bahasa Inggris Wajib: Unit 1 &amp; Unit 2</h1>
-  <p>Complete grammar formulas, key vocabulary lists, and interactive practice questions verified directly from the textbook.</p>
-  <div class="inf">
-    <div><small>Student Name</small><strong>Syareski Amelia Ilham</strong></div>
-    <div><small>Class</small><strong>X.4</strong></div>
-    <div><small>School</small><strong>SMA IT Al Ittihad</strong></div>
-    <div><small>Subject</small><strong>Bahasa Inggris Wajib</strong></div>
-  </div>
-</div></header>
+<header class="hero"><div class="hb">
+<div style="color:#db2777;letter-spacing:4px;margin-bottom:4px">🎀 ⋅ ˚̣- : ✧ : – ⭒ 🎀 ⭒ – : ✧ : -˚̣⋅ 🎀</div>
+<span class="bdg">Interactive Digital Study Guide</span>
+<h1>Bahasa Inggris Wajib: Unit 1 &amp; Unit 2</h1>
+<p style="color:#6e4e5b;font-size:.93rem">Complete grammar formulas, key vocabulary, and interactive practice quiz based on the textbook.</p>
+<div class="inf">
+<div><small>Student Name</small><strong>Syareski Amelia Ilham</strong></div>
+<div><small>Class</small><strong>X.4</strong></div>
+<div><small>School</small><strong>SMA IT Al Ittihad</strong></div>
+<div><small>Subject</small><strong>Bahasa Inggris Wajib</strong></div>
+</div></div></header>
 
 <main>
-  <div class="g2">
-    <div class="card"><h3>🎀 Unit 1: Big Decisions</h3><p style="font-size:.9rem">Life choices after school, New Year's resolutions, Present &amp; Future Tenses (review), and 12 vocabulary items.</p><a href="#u1" class="btn">🎀 Explore Unit 1 &rarr;</a></div>
-    <div class="card"><h3>🎀 Unit 2: A Hard Life</h3><p style="font-size:.9rem">Historical struggles (The Slave Trade), bathing history, climate solutions, Narrative Tenses &amp; used to/would.</p><a href="#u2" class="btn">🎀 Explore Unit 2 &rarr;</a></div>
-    <div class="card"><h3>✨ Interactive Practice Quiz</h3><p style="font-size:.9rem">Test your knowledge with 10 multiple-choice questions (5 Unit 1 + 5 Unit 2) with instant answer keys.</p><a href="#qz" class="btn">✨ Start Quiz &rarr;</a></div>
-  </div>
+<div class="g2">
+<div class="card"><h3>🎀 Unit 1: Big Decisions</h3><p style="font-size:.88rem">Life choices after school, resolutions, Present &amp; Future Tenses + 12 vocabulary items.</p><a href="#u1" class="btn">🎀 Read Unit 1 Below &darr;</a></div>
+<div class="card"><h3>🎀 Unit 2: A Hard Life</h3><p style="font-size:.88rem">Historical struggles, bathing history, climate solutions, Narrative Tenses &amp; used to/would.</p><a href="unit2.html" class="btn">🎀 Open Unit 2 &rarr;</a></div>
+<div class="card"><h3>✨ Practice Quiz (10 Qs)</h3><p style="font-size:.88rem">Test your score with 5 questions from Unit 1 and 5 questions from Unit 2.</p><a href="quiz.html" class="btn">✨ Start Quiz &rarr;</a></div>
+</div>
 
-  <!-- UNIT 1 -->
-  <div id="u1" class="s-hd"><h2>🎀 Unit 1: Big Decisions</h2><p>Textbook Pages 12–19 &bull; Life Choices, Resolutions, Future Plans &amp; Stress Management</p></div>
+<div id="u1" class="sh"><h2>🎀 Unit 1: Big Decisions</h2><p style="font-size:.88rem;color:#6e4e5b">Textbook Pages 12–19 &bull; Life Choices, Resolutions &amp; Future Plans</p></div>
 
-  <div class="card">
-    <h3>🌸 1. Topic &amp; Theme Overview</h3>
-    <p style="font-size:.92rem"><strong>Unit 1 (Big Decisions)</strong> focuses on making important life decisions after finishing school, setting positive resolutions, and managing daily stress.</p>
-    <div class="g2">
-      <div class="box"><strong>📖 Reading Focus:</strong> Forum <em>"What next?"</em> (gap years, university, career) and <em>"Before I Settle Down — A List"</em> (goals before age 30/40).</div>
-      <div class="box"><strong>💬 Communicative Focus:</strong> Expressing dissatisfaction (<em>"I'm not happy with...", "The problem is...", "If I'm honest...", "My parents are always..."</em>).</div>
-    </div>
-  </div>
+<div class="card"><h3>🌸 1. Topic &amp; Theme Overview</h3>
+<p style="font-size:.9rem"><strong>Unit 1 (Big Decisions)</strong> discusses making important life decisions after finishing school, setting positive resolutions, and managing daily stress.</p>
+<div class="g2">
+<div class="box"><strong>📖 Reading Focus:</strong> Forum <em>"What next?"</em> (gap years, university, career) &amp; <em>"Before I Settle Down — A List"</em>.</div>
+<div class="box"><strong>💬 Communicative Focus:</strong> Expressing dissatisfaction (<em>"I'm not happy with...", "The problem is...", "If I'm honest..."</em>).</div>
+</div></div>
 
-  <div class="card">
-    <h3>🎀 2. Grammar Focus</h3>
-    <div class="gb">
-      <div class="gt">A. Present Tenses (Review — Page 14)</div>
-      <ul>
-        <li><strong>Present Simple:</strong> Routines, habits, or permanent facts.</li>
-        <li><strong>Present Continuous:</strong> Actions happening now (or with <em>always</em> to complain about annoying habits).</li>
-        <li><strong>Present Perfect Simple:</strong> Past actions or experiences without mentioning specific time.</li>
-        <li><strong>Present Perfect Continuous:</strong> Actions that started in the past and are still continuing now.</li>
-      </ul>
-      <div class="g2">
-        <div class="fbx"><strong>Present Simple</strong>(+) S + V1(s/es)<br>(-) S + do/does + not + V1<br>(?) Do/Does + S + V1?</div>
-        <div class="fbx"><strong>Present Continuous</strong>(+) S + am/is/are + V-ing<br>(-) S + am/is/are + not + V-ing<br>(?) Am/Is/Are + S + V-ing?</div>
-        <div class="fbx"><strong>Present Perfect Simple</strong>(+) S + have/has + V3<br>(-) S + have/has + not + V3<br>(?) Have/Has + S + V3?</div>
-        <div class="fbx"><strong>Present Perfect Continuous</strong>(+) S + have/has + been + V-ing<br>(-) S + have/has + not + been + V-ing<br>(?) Have/Has + S + been + V-ing?</div>
-      </div>
+<div class="card"><h3>🎀 2. Grammar Focus</h3>
+<div class="gb"><strong style="color:var(--p)">A. Present Tenses (Review — Page 14)</strong>
+<ul><li><strong>Present Simple:</strong> Routines, habits, or permanent facts.</li><li><strong>Present Continuous:</strong> Happening now (with <em>always</em> = complaining).</li><li><strong>Present Perfect Simple:</strong> Past actions without specific time.</li><li><strong>Present Perfect Continuous:</strong> Started in past and still continuing.</li></ul>
+<div class="g2">
+<div class="fbx"><strong>Present Simple</strong>(+) S+V1(s/es) | (-) S+do/does+not+V1 | (?) Do/Does+S+V1?</div>
+<div class="fbx"><strong>Present Continuous</strong>(+) S+am/is/are+V-ing | (-) S+am/is/are+not+V-ing | (?) Am/Is/Are+S+V-ing?</div>
+<div class="fbx"><strong>Present Perfect Simple</strong>(+) S+have/has+V3 | (-) S+have/has+not+V3 | (?) Have/Has+S+V3?</div>
+<div class="fbx"><strong>Present Perfect Continuous</strong>(+) S+have/has+been+V-ing | (-) S+have/has+not+been+V-ing | (?) Have/Has+S+been+V-ing?</div>
+</div>
+<div class="tm"><strong>Time Markers:</strong> <em>every day, always, now, at the moment, already, yet, for, since, recently</em>.</div>
+<ol><li><strong>[+]</strong> She <strong>studies</strong> for two hours every evening to prepare for exams.</li><li><strong>[-]</strong> I <strong>haven't decided</strong> which university major to choose yet.</li><li><strong>[?]</strong> How long <strong>have you been practising</strong> the piano for the concert?</li></ol></div>
+
+<div class="gb"><strong style="color:var(--p)">B. Future Tenses (Review — Page 15)</strong>
+<ul><li><strong>Present Continuous:</strong> Fixed future arrangements.</li><li><strong>Be going to:</strong> Future intentions &amp; resolutions.</li><li><strong>Will:</strong> Predictions based on opinion (<em>I think, I'm sure</em>).</li></ul>
+<div class="g2">
+<div class="fbx"><strong>Present Continuous</strong>(+) S+am/is/are+V-ing | (-) S+am/is/are+not+V-ing | (?) Am/Is/Are+S+V-ing?</div>
+<div class="fbx"><strong>Be Going To</strong>(+) S+am/is/are+going to+V1 | (-) S+am/is/are+not+going to+V1 | (?) Am/Is/Are+S+going to+V1?</div>
+<div class="fbx"><strong>Will</strong>(+) S+will+V1 | (-) S+won't+V1 | (?) Will+S+V1?</div>
+</div>
+<div class="tm"><strong>Time Markers:</strong> <em>tomorrow at 10 am, this Friday, next week, next year, I'm sure, I think</em>.</div>
+<ol><li><strong>[+]</strong> We <strong>are meeting</strong> our academic advisor tomorrow at 9 a.m.</li><li><strong>[-]</strong> I <strong>am not going to eat</strong> junk food this year because it is my resolution.</li><li><strong>[?]</strong> Do you think our school team <strong>will win</strong> the national debate competition?</li></ol></div></div>
+
+<div class="card"><h3>✨ 3. Key Vocabulary (12 Items)</h3><div class="tw"><table>
+<thead><tr><th>No</th><th>Vocabulary</th><th>Meaning</th><th>Context Example</th></tr></thead><tbody>
+<tr><td>1</td><td class="vw">make a resolution</td><td>Membuat tekad/resolusi</td><td>Every January, I <strong>make a resolution</strong> to wake up earlier.</td></tr>
+<tr><td>2</td><td class="vw">give something up</td><td>Berhenti melakukan sesuatu</td><td>He decided to <strong>give up</strong> playing games on school nights.</td></tr>
+<tr><td>3</td><td class="vw">do well</td><td>Berhasil / mendapat hasil baik</td><td>If you revise consistently, you will <strong>do well</strong> in exams.</td></tr>
+<tr><td>4</td><td class="vw">struggle with</td><td>Kesulitan menghadapi sesuatu</td><td>Many students <strong>struggle with</strong> time management.</td></tr>
